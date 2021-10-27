@@ -1,1 +1,1 @@
-Welcome to the kpu_sandol_team wiki!
+산돌이 레포 위키입니다.
